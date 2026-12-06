@@ -1,0 +1,58 @@
+[
+  {
+    "slug": "web-development",
+    "title": "Modern Web Development",
+    "tagline": "BUILT TO PERFORM",
+    "description": "Fast, accessible, conversion-focused websites and web apps built with Next.js, React and modern tooling.",
+    "icon": "code",
+    "features": [
+      "Next.js & React apps",
+      "Headless CMS integrations",
+      "Design systems",
+      "Core Web Vitals optimization"
+    ],
+    "order": 1
+  },
+  {
+    "slug": "seo-growth",
+    "title": "SEO That Compounds",
+    "tagline": "DISCOVERED BY DESIGN",
+    "description": "Technical SEO, content architecture and structured data that help your business get found — and stay found.",
+    "icon": "search",
+    "features": [
+      "Technical audits",
+      "Content strategy",
+      "Schema & metadata",
+      "Analytics & reporting"
+    ],
+    "order": 2
+  },
+  {
+    "slug": "custom-platforms",
+    "title": "Custom Platforms",
+    "tagline": "BUILT AROUND YOU",
+    "description": "Dashboards, portals and internal tools that replace spreadsheets and give your team real leverage.",
+    "icon": "layers",
+    "features": [
+      "Role-based access",
+      "Real-time data",
+      "Third-party APIs",
+      "Automation workflows"
+    ],
+    "order": 3
+  },
+  {
+    "slug": "cloud-devops",
+    "title": "Cloud & Performance",
+    "tagline": "SCALE WITHOUT DRAMA",
+    "description": "Deployment pipelines, observability and infrastructure that keep your product fast under pressure.",
+    "icon": "cloud",
+    "features": [
+      "CI/CD pipelines",
+      "Edge caching",
+      "Monitoring & alerts",
+      "Security hardening"
+    ],
+    "order": 4
+  }
+]

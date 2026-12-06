@@ -1,0 +1,33 @@
+[
+  {
+    "company": "Turn2Grow",
+    "shortName": "T2G",
+    "email": "hello@turn2grow.com",
+    "phone": "+1 (555) 204-7269",
+    "location": "Remote · Worldwide",
+    "heroTitle": "SOFTWARE THAT HELPS YOU SCALE",
+    "heroText": "We turn ambitious ideas into real, working platforms — ones that attract customers, earn trust, and scale with your business.",
+    "aboutTitle": "WE DON'T BUILD AVERAGE. WE BUILD WHAT GROWS.",
+    "aboutText": "Turn2Grow is a software development partner for companies that refuse to blend in. We combine sharp strategy, thoughtful design, and engineering that holds up under real traffic.",
+    "stats": [
+      {
+        "value": "99%",
+        "label": "Uptime across platforms"
+      },
+      {
+        "value": "95%",
+        "label": "Pages faster than industry average"
+      },
+      {
+        "value": "2X",
+        "label": "Faster delivery cycles"
+      }
+    ],
+    "socials": {
+      "linkedin": "https://linkedin.com",
+      "x": "https://x.com",
+      "instagram": "https://instagram.com",
+      "github": "https://github.com"
+    }
+  }
+]

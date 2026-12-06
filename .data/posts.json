@@ -1,0 +1,62 @@
+[
+  {
+    "title": "Why the MERN Stack Still Powers Modern Web Apps",
+    "slug": "why-mern-stack-powers-modern-web-apps",
+    "excerpt": "A practical look at why MongoDB, Express, React and Node remain a dependable foundation for product teams.",
+    "category": "Engineering",
+    "readTime": "6 min read",
+    "image": "/art/blog-1.svg",
+    "published": true,
+    "content": "## A stack that stays out of your way\n\nWhen you build a product that has to change every week, the stack matters less than how quickly your team can move. MERN keeps that friction low: one language across the stack, a flexible document database, and a UI layer with an enormous ecosystem.\n\n## Flexible data from day one\n\nMongoDB lets you model data around how your product actually works. Early-stage products change shape constantly — rigid schemas turn every pivot into a migration project.\n\n- Iterate on features without rewriting the database\n- Store structured and semi-structured content side by side\n- Scale reads with indexes that match real queries\n\n## React keeps the interface predictable\n\nComponent-driven UI means the second feature is easier than the first. Pair it with a framework like Next.js and you get server rendering, routing and performance budgets built in.\n\n## The verdict\n\nMERN isn't fashionable. It is dependable, hireable and fast to ship with — which is exactly what growing businesses need."
+  },
+  {
+    "title": "Core Web Vitals Are a Business Metric",
+    "slug": "core-web-vitals-are-a-business-metric",
+    "excerpt": "Speed isn't a developer vanity metric. Here's how performance shows up in revenue, retention and rankings.",
+    "category": "Performance",
+    "readTime": "5 min read",
+    "image": "/art/blog-2.svg",
+    "published": true,
+    "content": "## Speed is part of the product\n\nA slow page is a broken first impression. Visitors don't see your architecture — they feel the delay, and they leave.\n\n## What actually moves the needle\n\n- Serve the right image size for every viewport\n- Render critical content on the server\n- Remove third-party scripts that block the main thread\n- Cache aggressively at the edge\n\n## Measure before you optimize\n\nField data beats lab data. Start with real user monitoring, find the slowest journey, and fix the thing that actually costs you customers.\n\nPerformance is not a feature you add at the end. It is a decision you make at the start."
+  },
+  {
+    "title": "Designing Dashboards People Actually Use",
+    "slug": "designing-dashboards-people-actually-use",
+    "excerpt": "Most dashboards are data dumps. A useful one answers a question in under five seconds.",
+    "category": "Product",
+    "readTime": "7 min read",
+    "image": "/art/blog-3.svg",
+    "published": true,
+    "content": "## Start with the decision\n\nBefore choosing a chart, ask what decision the user makes after looking at it. If there's no decision, there's no dashboard.\n\n## A simple hierarchy\n\n1. The headline number they check every morning\n2. The trend that explains whether it's good or bad\n3. The drill-down that tells them what to do next\n\n## Make the state obvious\n\nUse color sparingly and consistently. Empty states, loading states and errors deserve as much care as the happy path.\n\nGood dashboards don't impress. They inform."
+  },
+  {
+    "title": "A Practical Guide to Secure APIs",
+    "slug": "practical-guide-to-secure-apis",
+    "excerpt": "Authentication, authorization and the small habits that stop the most common production incidents.",
+    "category": "Security",
+    "readTime": "8 min read",
+    "image": "/art/blog-4.svg",
+    "published": true,
+    "content": "## Trust nothing by default\n\nZero trust isn't a product you buy — it's a set of assumptions you make. Validate input at every boundary and assume every request is hostile until proven otherwise.\n\n## The basics that matter\n\n- Hash passwords with a modern algorithm\n- Keep secrets out of source control\n- Set short-lived, httpOnly session cookies\n- Rate-limit expensive endpoints\n\n## Log for the incident you haven't seen yet\n\nUseful logs make the difference between a five-minute fix and a weekend. Record what changed, who changed it, and when."
+  },
+  {
+    "title": "When Should You Build Custom Software?",
+    "slug": "when-should-you-build-custom-software",
+    "excerpt": "Off-the-shelf tools are great — until they become the bottleneck. Here's how to know when it's time.",
+    "category": "Strategy",
+    "readTime": "6 min read",
+    "image": "/art/blog-5.svg",
+    "published": true,
+    "content": "## Start with the constraint\n\nCustom software makes sense when a tool limits how you serve customers, not because a feature list looks exciting.\n\n## Signs it's time\n\n- Your team has built a spreadsheet on top of a spreadsheet\n- A manual process is growing faster than your headcount\n- The tool's roadmap doesn't include what your business needs\n\n## Start smaller than you think\n\nBuild the narrowest thing that removes the constraint, then expand. The goal is leverage, not a giant launch."
+  },
+  {
+    "title": "How We Ship in Two-Week Cycles",
+    "slug": "how-we-ship-in-two-week-cycles",
+    "excerpt": "Our delivery rhythm, explained — from the first workshop to the first release and everything after.",
+    "category": "Process",
+    "readTime": "4 min read",
+    "image": "/art/blog-6.svg",
+    "published": true,
+    "content": "## Week zero is the most important\n\nWe start by agreeing on what success looks like. A measurable goal beats a long feature list every time.\n\n## The rhythm\n\n- Monday: review priorities and demo what's ready\n- Midweek: unblock decisions before they become delays\n- Friday: ship to a real environment, even if it's small\n\n## Feedback beats guesswork\n\nShort cycles surface wrong assumptions early. That is the whole point — not to be busy, but to learn quickly."
+  }
+]

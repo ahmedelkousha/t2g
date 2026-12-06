@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" fill="none">
+  <defs>
+    <radialGradient id="glow" cx="50%" cy="70%" r="60%">
+      <stop stop-color="#fa7a45" stop-opacity=".32"/>
+      <stop offset="1" stop-color="#fa7a45" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="barFill" x1="0" y1="1" x2="0" y2="0">
+      <stop stop-color="#fa7a45" stop-opacity=".08"/>
+      <stop offset="1" stop-color="#fa7a45" stop-opacity=".75"/>
+    </linearGradient>
+    <linearGradient id="lineGrad" x1="100" y1="0" x2="1100" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#ffd1ae"/>
+      <stop offset=".5" stop-color="#fa7a45"/>
+      <stop offset="1" stop-color="#ffb184"/>
+    </linearGradient>
+    <linearGradient id="area" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#fa7a45" stop-opacity=".35"/>
+      <stop offset="1" stop-color="#fa7a45" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="16"/></filter>
+  </defs>
+
+  <ellipse cx="600" cy="560" rx="560" ry="320" fill="url(#glow)"/>
+
+  <!-- grid -->
+  <g stroke="#ffffff" stroke-opacity=".055">
+    <path d="M80 120h1040M80 240h1040M80 360h1040M80 480h1040M80 600h1040M80 720h1040"/>
+    <path d="M80 120v600M260 120v600M440 120v600M620 120v600M800 120v600M980 120v600M1120 120v600"/>
+  </g>
+
+  <!-- bars -->
+  <g>
+    <rect x="130" y="530" width="66" height="190" rx="8" fill="url(#barFill)" opacity=".38"/>
+    <rect x="260" y="478" width="66" height="242" rx="8" fill="url(#barFill)" opacity=".5"/>
+    <rect x="390" y="430" width="66" height="290" rx="8" fill="url(#barFill)" opacity=".62"/>
+    <rect x="520" y="356" width="66" height="364" rx="8" fill="url(#barFill)" opacity=".76"/>
+    <rect x="650" y="292" width="66" height="428" rx="8" fill="url(#barFill)" opacity=".86"/>
+    <rect x="780" y="216" width="66" height="504" rx="8" fill="url(#barFill)"/>
+    <rect x="910" y="140" width="66" height="580" rx="8" fill="url(#barFill)"/>
+  </g>
+  <g stroke="#ffd1ae" stroke-opacity=".55">
+    <path d="M130 530h66M260 478h66M390 430h66M520 356h66M650 292h66M780 216h66M910 140h66"/>
+  </g>
+
+  <!-- growth curve -->
+  <path d="M163 508 293 452 423 404 553 330 683 266 813 188 943 112" stroke="url(#lineGrad)" stroke-width="22" opacity=".18" filter="url(#soft)"/>
+  <path d="M163 508 293 452 423 404 553 330 683 266 813 188 943 112" stroke="url(#lineGrad)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M163 508 293 452 423 404 553 330 683 266 813 188 943 112v608H163Z" fill="url(#area)" opacity=".5"/>
+  <g fill="#0a0a0c" stroke="#ffd1ae" stroke-width="3">
+    <circle cx="163" cy="508" r="7"/><circle cx="293" cy="452" r="7"/>
+    <circle cx="423" cy="404" r="7"/><circle cx="553" cy="330" r="7"/>
+    <circle cx="683" cy="266" r="7"/><circle cx="813" cy="188" r="7"/>
+  </g>
+  <circle cx="943" cy="112" r="11" fill="#fa7a45"/>
+  <circle cx="943" cy="112" r="26" fill="#fa7a45" opacity=".35" filter="url(#soft)"/>
+
+  <!-- data labels -->
+  <g transform="translate(930 34)">
+    <rect width="150" height="60" rx="14" fill="#0a0a0c" stroke="#ffffff" stroke-opacity=".18"/>
+    <rect x="16" y="15" width="54" height="7" rx="3.5" fill="#fff" opacity=".3"/>
+    <text x="16" y="47" fill="#fa7a45" font-family="ui-monospace,monospace" font-size="22" font-weight="700">3.4×</text>
+  </g>
+  <g transform="translate(120 240)">
+    <rect width="132" height="50" rx="12" fill="#0a0a0c" stroke="#ffffff" stroke-opacity=".12"/>
+    <rect x="14" y="14" width="42" height="6" rx="3" fill="#fff" opacity=".22"/>
+    <path d="M14 36h28l10-10 12 16 10-8h22" stroke="#fa7a45" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <path d="M1000 660h80M1040 620v80" stroke="#fa7a45" stroke-opacity=".5"/>
+  <circle cx="1096" cy="620" r="3" fill="#fff" opacity=".6"/>
+</svg>

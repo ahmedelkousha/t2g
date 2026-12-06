@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" fill="none">
+  <defs>
+    <radialGradient id="g" cx="50%" cy="50%" r="55%"><stop stop-color="#fa7a45" stop-opacity=".3"/><stop offset="1" stop-color="#fa7a45" stop-opacity="0"/></radialGradient>
+    <linearGradient id="a" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#d4572a"/><stop offset="1" stop-color="#ffc79f"/></linearGradient>
+    <filter id="b" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="16"/></filter>
+  </defs>
+  <ellipse cx="400" cy="280" rx="380" ry="250" fill="url(#g)"/>
+  <g stroke="#ffffff" stroke-opacity=".07">
+    <circle cx="400" cy="264" r="200"/><circle cx="400" cy="264" r="148"/><circle cx="400" cy="264" r="96"/>
+  </g>
+  <path d="M292 300c-38 0-68-30-68-68s30-68 68-68c10-46 50-80 98-80 56 0 102 42 108 96 42 2 76 36 76 78s-34 78-76 78H296Z" fill="#fa7a45" opacity=".18" filter="url(#b)"/>
+  <path d="M292 300c-38 0-68-30-68-68s30-68 68-68c10-46 50-80 98-80 56 0 102 42 108 96 42 2 76 36 76 78s-34 78-76 78H296Z" fill="#0d0d10" stroke="#fa7a45" stroke-opacity=".65" stroke-width="2"/>
+  <path d="M280 236h164M280 260h120" stroke="#fff" stroke-opacity=".2" stroke-linecap="round"/>
+  <path d="M298 184h112" stroke="#fff" stroke-opacity=".14" stroke-linecap="round"/>
+  <g stroke="#fa7a45" stroke-opacity=".45" stroke-width="1.5" stroke-dasharray="5 6">
+    <path d="M400 328v72M400 400H180M400 400h220M180 400v52M620 400v52"/>
+  </g>
+  <g>
+    <g transform="translate(130 452)"><rect width="100" height="56" rx="12" fill="#0a0a0c" stroke="#fff" stroke-opacity=".18"/><circle cx="24" cy="28" r="6" fill="#fa7a45"/><rect x="40" y="24" width="44" height="7" rx="3.5" fill="#fff" opacity=".3"/></g>
+    <g transform="translate(350 452)"><rect width="100" height="56" rx="12" fill="#0a0a0c" stroke="#fff" stroke-opacity=".18"/><circle cx="24" cy="28" r="6" fill="#fa7a45"/><rect x="40" y="24" width="44" height="7" rx="3.5" fill="#fff" opacity=".3"/></g>
+    <g transform="translate(570 452)"><rect width="100" height="56" rx="12" fill="#0a0a0c" stroke="#fff" stroke-opacity=".18"/><circle cx="24" cy="28" r="6" fill="#fa7a45"/><rect x="40" y="24" width="44" height="7" rx="3.5" fill="#fff" opacity=".3"/></g>
+  </g>
+  <g transform="translate(596 100)">
+    <rect width="140" height="76" rx="14" fill="#0a0a0c" stroke="#fff" stroke-opacity=".18"/>
+    <rect x="16" y="16" width="62" height="7" rx="3.5" fill="#fff" opacity=".35"/>
+    <path d="M16 54h22l12-16 14 24 12-12h48" stroke="url(#a)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g fill="#ffd1ae">
+    <path d="M116 140l4 14 14 4-14 4-4 14-4-14-14-4 14-4 4-14Z" opacity=".6"/>
+    <path d="M704 330l3 12 12 3-12 3-3 12-3-12-12-3 12-3 3-12Z" opacity=".55"/>
+  </g>
+</svg>

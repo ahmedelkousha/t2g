@@ -1,0 +1,109 @@
+[
+  {
+    "title": "Northstar Analytics",
+    "slug": "northstar-analytics",
+    "category": "SaaS Platform",
+    "summary": "A real-time analytics dashboard that turns messy data into daily decisions.",
+    "description": "We rebuilt Northstar's analytics suite from the ground up with a streaming data pipeline, role-based workspaces and a dashboard that loads in under a second — even with millions of events.",
+    "image": "/art/project-1.svg",
+    "tags": [
+      "Next.js",
+      "MongoDB",
+      "Charts",
+      "Realtime"
+    ],
+    "link": "#",
+    "year": "2026",
+    "featured": true,
+    "order": 1
+  },
+  {
+    "title": "Vela Commerce",
+    "slug": "vela-commerce",
+    "category": "E-Commerce",
+    "summary": "A headless storefront engineered for speed and a 38% lift in conversions.",
+    "description": "A composable commerce experience with instant search, edge-rendered product pages and a checkout that never gets in the way. Designed to grow with the catalog, not against it.",
+    "image": "/art/project-2.svg",
+    "tags": [
+      "Headless",
+      "Stripe",
+      "Edge",
+      "SEO"
+    ],
+    "link": "#",
+    "year": "2025",
+    "featured": true,
+    "order": 2
+  },
+  {
+    "title": "Orbit Field Service",
+    "slug": "orbit-field-service",
+    "category": "Operations",
+    "summary": "Dispatch, tracking and invoicing in one platform for field teams.",
+    "description": "Orbit replaced a patchwork of spreadsheets and messaging threads with one operational hub: live job assignment, GPS check-ins, offline-capable mobile views and automated invoicing.",
+    "image": "/art/project-3.svg",
+    "tags": [
+      "Mobile",
+      "Maps",
+      "Automation",
+      "MongoDB"
+    ],
+    "link": "#",
+    "year": "2025",
+    "featured": true,
+    "order": 3
+  },
+  {
+    "title": "Halo Health Portal",
+    "slug": "halo-health-portal",
+    "category": "Healthcare",
+    "summary": "A secure patient portal with zero-trust access and a calmer experience.",
+    "description": "A HIPAA-minded patient experience with encrypted records, audit trails and an interface that makes booking, messaging and results feel effortless.",
+    "image": "/art/project-4.svg",
+    "tags": [
+      "Security",
+      "Auth",
+      "Accessibility",
+      "API"
+    ],
+    "link": "#",
+    "year": "2024",
+    "featured": true,
+    "order": 4
+  },
+  {
+    "title": "Studio Kinfolk",
+    "slug": "studio-kinfolk",
+    "category": "Brand & Web",
+    "summary": "An editorial portfolio that makes a creative studio impossible to ignore.",
+    "description": "A motion-rich portfolio with a custom CMS, case-study templates and image pipelines tuned for a flawless score on every device.",
+    "image": "/art/project-5.svg",
+    "tags": [
+      "Design",
+      "CMS",
+      "Motion",
+      "Performance"
+    ],
+    "link": "#",
+    "year": "2024",
+    "featured": false,
+    "order": 5
+  },
+  {
+    "title": "Gridline Workflow",
+    "slug": "gridline-workflow",
+    "category": "Internal Tools",
+    "summary": "Automated approvals that saved a logistics team 20 hours a week.",
+    "description": "A lightweight internal tool connecting email, inventory and accounting — with rules that remove repetitive admin work and a clear audit trail for every action.",
+    "image": "/art/project-6.svg",
+    "tags": [
+      "Automation",
+      "Integrations",
+      "Dashboards"
+    ],
+    "link": "#",
+    "year": "2024",
+    "featured": false,
+    "order": 6
+  }
+]
